@@ -123,11 +123,13 @@
    "child": true,
    "docPath": "frontend-tools",
    "reachable": "sidebar",
-   "status": "✅",
+   "status": "❌",
    "findings": [
     3
    ],
-   "notes": [],
+   "notes": [
+    "Issue: the agent never gets the frontend tool, so the filter is never set."
+   ],
    "links": [],
    "probed": false
   },
@@ -139,11 +141,13 @@
    "child": true,
    "docPath": "generative-ui/tool-based",
    "reachable": "sidebar",
-   "status": "✅",
+   "status": "❌",
    "findings": [
-    3
+    19
    ],
-   "notes": [],
+   "notes": [
+    "Issue: the agent never gets `show_weather`, so no weather card shows."
+   ],
    "links": [],
    "probed": false
   },
@@ -160,6 +164,7 @@
     10
    ],
    "notes": [
+    "Note: the doc's model gpt-6-luna rejects tool calls (400); recorded with gpt-4o-mini.",
     "Note: the card reads `parameters.city` but the Agent Spec tool argument is `location`, so the card heading stays empty."
    ],
    "links": [],
@@ -282,12 +287,12 @@
    "child": true,
    "docPath": "human-in-the-loop",
    "reachable": "sidebar",
-   "status": "❌",
+   "status": "✅",
    "findings": [
     6
    ],
    "notes": [
-    "Issue: no approval card ever shows; the page never gives the Agent its ClientTool goes into, and with the Agent Spec docs' model (gpt-6-luna) every run with a tool fails with an OpenAI 400."
+    "Note: the doc's model gpt-6-luna rejects tool calls (400); recorded with gpt-4o-mini."
    ],
    "links": [],
    "probed": false
@@ -354,12 +359,14 @@
    "child": true,
    "docPath": "webmcp",
    "reachable": "sidebar",
-   "status": "✅",
+   "status": "❌",
    "findings": [
-    11
+    20,
+    11,
+    21
    ],
    "notes": [
-    "Note: `searchOrders()` (the app's own function) is never defined."
+    "Issue: the Agent Spec agent never gets `searchOrders`, so it is never called."
    ],
    "links": [],
    "probed": false
