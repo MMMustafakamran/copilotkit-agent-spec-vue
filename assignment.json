@@ -387,7 +387,8 @@
     "Note: `agent.json` is never given, and the UI step is Next.js only (`pnpm dev`, localhost:3000)."
    ],
    "links": [],
-   "probed": false
+   "probed": false,
+   "excluded": "Integration with AG-UI page: not filmed or reported (owner decision)"
   },
   {
    "id": "wayflow",
@@ -405,7 +406,8 @@
     "Note: `agent.json` is never given, and the UI step is Next.js only (`pnpm dev`, localhost:3000)."
    ],
    "links": [],
-   "probed": false
+   "probed": false,
+   "excluded": "Integration with AG-UI page: not filmed or reported (owner decision)"
   },
   {
    "id": "subagents",
