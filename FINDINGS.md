@@ -2,7 +2,7 @@
 
 Open doc defects on the Vue section of the Agent Spec docs (Vue 3 + Vite frontend, Agent Spec Python backend). Not probed yet: statuses come from the QA team's testing doc; entries with no team row come from the doc and the published adapter source (`ag_ui_agentspec`); the first probe run confirms each entry.
 
-Stack: @copilotkit/vue 1.91.0, @copilotkit/runtime 1.91.0 (npm latest), @ag-ui/client 1.0.5, vue 3.5.46, vite 8.3.8, zod 4.6.7 · ag-ui-agent-spec 0.2.0, pyagentspec 26.3.1, langgraph 1.2.24, wayflowcore 26.1.2, fastapi 0.165.0, uvicorn 0.55.0 (backend/uv.lock) · Python 3.13.15, Node 26.7.0, npm 12.0.2 · Windows 11 Pro · docs https://docs.copilotkit.ai/vue/agent-spec, snapshot 2026-12-02
+Stack: @copilotkit/vue 1.91.0, @copilotkit/runtime 1.91.0 (npm latest), @ag-ui/client 1.0.5, vue 3.5.47, vite 8.4.1, zod 4.6.7 · ag-ui-agent-spec 0.2.0, pyagentspec 26.3.1, langgraph 1.2.25, wayflowcore 26.1.2, fastapi 0.165.2, uvicorn 0.55.0 (backend/uv.lock) · Python 3.13.15, Node 26.7.0, npm 12.0.2 · Windows 11 Pro · docs https://docs.copilotkit.ai/vue/agent-spec, snapshot 2026-12-02
 
 ## Dev blockers
 
@@ -27,7 +27,7 @@ Stack: @copilotkit/vue 1.91.0, @copilotkit/runtime 1.91.0 (npm latest), @ag-ui/c
 ### [Render agent state in your app](https://docs.copilotkit.ai/vue/agent-spec/shared-state/rendering-in-app)
 
 **#4 The agent does not act on the state the app writes (already reported by the team on the React Native page, ⚠️; their React row is ✅).**
-- **Doc:** "A click handler can push a new value that the agent reads on its next turn"; "Ask the agent to mark the prototype item as done. The item's `data-done` changes to `true` on the canvas without a page reload." Shared State, linked for "the same agent", says shared state is not available for Agent Spec; this page has no such note.
+- **Doc:** "A click handler can push a new value that the agent reads on its next turn"; "Ask the agent to mark the prototype item as done. The item's `data-done` changes to `true` on the canvas without a page reload." The page's in-content "Shared State" links go to the generic `/vue/shared-state`, which has no Agent Spec note; only the sidebar's Agent Spec Shared State page (the page before this one) says shared state is not available for Agent Spec. This page has no such note.
 - **Result (expected):** the canvas renders, but `data-done` on "Build a prototype" stays `false`: the adapter never reads `RunAgentInput.state` and emits no state events.
 
 ### [Agent Read-Only Context](https://docs.copilotkit.ai/vue/agent-spec/shared-state/agent-readonly)

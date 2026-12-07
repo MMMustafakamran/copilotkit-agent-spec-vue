@@ -7,11 +7,11 @@
   "@copilotkit/vue": "1.91.0",
   "@copilotkit/runtime": "1.91.0",
   "@ag-ui/client": "1.0.5",
-  "vue": "3.5.46",
-  "vite": "8.3.8",
+  "vue": "3.5.47",
+  "vite": "8.4.1",
   "ag-ui-agent-spec": "0.2.0",
   "pyagentspec": "26.3.1",
-  "langgraph": "1.2.24",
+  "langgraph": "1.2.25",
   "wayflowcore": "26.1.2"
  },
  "testedContext": {
